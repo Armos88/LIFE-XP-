@@ -61,7 +61,8 @@ class MainActivity : ComponentActivity() {
   }
   web.webChromeClient=object:WebChromeClient(){
    override fun onGeolocationPermissionsShowPrompt(o:String,callback:GeolocationPermissions.Callback){
-    if(o!=origin || !trusted(web.url)){callback.invoke(o,false,false);return}
+    if(o.trimEnd('/')!=origin || !trusted(web.url)){callback.invoke(o,false,false);return}
+    if(androidx.core.content.ContextCompat.checkSelfPermission(this@MainActivity,Manifest.permission.ACCESS_FINE_LOCATION)==android.content.pm.PackageManager.PERMISSION_GRANTED || androidx.core.content.ContextCompat.checkSelfPermission(this@MainActivity,Manifest.permission.ACCESS_COARSE_LOCATION)==android.content.pm.PackageManager.PERMISSION_GRANTED){callback.invoke(o,true,false);return}
     pendingGeo?.invoke(pendingOrigin,false,false);pendingGeo=callback;pendingOrigin=o
     geoRequest.launch(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION,Manifest.permission.ACCESS_COARSE_LOCATION))
    }
