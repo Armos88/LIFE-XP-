@@ -50,7 +50,7 @@ class MainActivity : ComponentActivity() {
  override fun onCreate(savedInstanceState: Bundle?) {
   super.onCreate(savedInstanceState)
   web=WebView(this); setContentView(web)
-  web.settings.apply { javaScriptEnabled=true; domStorageEnabled=true; allowFileAccess=false; allowContentAccess=false; mixedContentMode=WebSettings.MIXED_CONTENT_NEVER; setGeolocationEnabled(true) }
+  web.settings.apply { javaScriptEnabled=true; domStorageEnabled=true; allowFileAccess=false; allowContentAccess=false; mixedContentMode=WebSettings.MIXED_CONTENT_NEVER_ALLOW; setGeolocationEnabled(true) }
   web.webViewClient=object:WebViewClient(){
    override fun shouldOverrideUrlLoading(view:WebView, request:WebResourceRequest):Boolean {
     if(!request.isForMainFrame)return false
