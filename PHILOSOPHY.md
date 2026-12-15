@@ -1,0 +1,3 @@
+# LIFE XP: product principles
+
+LIFE XP exists to help people enjoy accomplishing real-life goals. Personal progress is local; do not introduce a central user database, registration requirement, advertising trackers, sale of personal data or payment-based progression. No paid XP, premium missions, loot boxes or manipulative streak penalties. Rest is valid. Rewards are self-reported and cosmetic. Make data export, restoration and deletion accessible. Optional external integrations must be transparent about provider requests and permissions. Core functionality should work offline in the eventual packaged app. The current web build still uses external libraries, hosting and optional map/calendar services; their ordinary request logs are outside our control.
