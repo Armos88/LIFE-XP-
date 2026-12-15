@@ -50,3 +50,23 @@ button.primary,#missions button:not(:disabled),.relationship-mission button:not(
 #worldtabs button.active,#worldtabs button[data-tab].active{background:linear-gradient(125deg,#235a8d,#393a7a);border-color:#a2d4ff;color:#f1faff}
 .portrait-trigger{border-color:#5c91bc!important;background:#20334c!important}.portrait-thumb{border-color:#a5d8ff!important}.portrait-sheet h2{color:#a5d8ff!important}.portrait-grid h3{color:#a5d8ff!important}.portrait-choice[aria-pressed=true]:after{background:#337eb6!important}
 #worldmap .lxp-pin,.lxp-pin{background:#236caa}#dashClock{color:#a5e4ff!important}.relationship-mission{border-left-color:#9dd4ff}.heartplus,#feedback.heart-feedback{color:#9dd4ff}input[type=range],input[type=checkbox]{accent-color:#92caff}
+
+/* Frosted acrylic dashboard, etched task emblems */
+body{background:radial-gradient(ellipse at 15% 0,#245d8055,transparent 600px),radial-gradient(ellipse at 85% 25%,#55417d55,transparent 680px),radial-gradient(ellipse at 70% 90%,#24657530,transparent 600px),#101522}
+#dashboardpanel .panel,.dash-hero{background:linear-gradient(125deg,#b8e7ff13 0%,#a5c7ff06 32%,#637eb321 100%),#182236e8;border:1px solid #a2d4ff45;box-shadow:inset 0 1px 0 #e3f5ff30,inset 1px 0 0 #c5e7ff14,0 10px 30px #070b1850;border-radius:20px}
+.dash-hero{background:linear-gradient(125deg,#aad9ff22,#7c96d90d 50%,#8cd9f325),#19283deb;border-color:#a5d8ff80;box-shadow:inset 0 1px 0 #eefaff55,0 0 22px #86caff15,0 12px 30px #070b1855}
+#stats>div,.dash-metric,.dash-tile{background:linear-gradient(155deg,#b6daff14,#728cbe08),#182437d9;border-color:#a4cfff32;box-shadow:inset 0 1px 0 #e1f3ff20,0 4px 12px #0002}
+.event-card{background:linear-gradient(140deg,#a5d8ff0e,#acb0f00a 65%,#a5d8ff0d),#172236f5;border-color:#a4cfff35;box-shadow:inset 0 1px 0 #e1f3ff18}
+.event-card.tattoo-card{border-left:3px solid var(--tattoo-accent)}
+.tattoo-heading{position:relative;isolation:isolate;display:flex;align-items:center;gap:12px;min-height:62px;overflow:hidden;padding:3px 0 8px}
+.tattoo-heading>div{min-width:0;flex:1}
+.tattoo-badge,.task-tattoo{display:grid;place-items:center;flex:none;color:var(--tattoo-accent);border:1px solid currentColor;background:#10182799;border-radius:12px}
+.tattoo-badge{width:46px;height:46px;box-shadow:0 0 12px color-mix(in srgb,var(--tattoo-accent) 22%,transparent);transform:rotate(-6deg)}
+.tattoo-badge svg{width:29px;height:29px}
+.tattoo-watermark{position:absolute;right:5px;top:-20px;width:105px;height:105px;color:var(--tattoo-accent);opacity:.12;transform:rotate(-15deg);pointer-events:none;z-index:-1}
+.tattoo-watermark svg{width:100%;height:100%}
+.task-tattoo{width:34px;height:34px;border-radius:10px;color:#8edfff;opacity:.94}.task-tattoo svg{width:23px;height:23px}
+.tattoo-day .task-tattoo{color:#ffd08c}.tattoo-bonus .task-tattoo{color:#c5afff}.tattoo-follow .task-tattoo{color:#91e7c9}.event-step.done .task-tattoo{opacity:.48}
+.tattoo-heading h3{color:#f2f7ff}.tattoo-heading .event-meta{margin:4px 0 0}.event-step>div{overflow-wrap:anywhere}
+@supports(backdrop-filter:blur(10px)){.dash-hero,#lxpSidebar{backdrop-filter:blur(12px)}}
+@media(max-width:520px){.tattoo-heading{gap:9px}.tattoo-badge{width:40px;height:40px}.tattoo-badge svg{width:25px;height:25px}.task-tattoo{width:29px;height:29px;border-radius:8px}.task-tattoo svg{width:19px;height:19px}.event-step{gap:7px}.tattoo-watermark{width:85px;height:85px}.dash-hero{backdrop-filter:none!important}body{background-attachment:scroll}}
