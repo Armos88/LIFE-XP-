@@ -1,41 +1,52 @@
-/* LIFE XP: Vice 2026 | neon accents, readable surfaces */
-:root{--bg:#10101c;--surface:#191b2b;--surface2:#22243a;--pink:#ff75bf;--mint:#67f4d9;--muted:#bdc0d6;--line:#453955;--cyan:#68eafa;--sunset:#ffb487}
-body{background:radial-gradient(ellipse at 88% 0,#46203f88 0,transparent 530px),radial-gradient(ellipse at 0 32%,#12354b66,transparent 580px),#10101c;background-attachment:fixed}
-.brandline h1{color:#ff8dc9;text-shadow:0 0 18px #ff45975c;letter-spacing:-1.8px;font-weight:950}
+/* LIFE XP: Miami After Dark | baby blue club lighting */
+:root{--bg:#10101c;--surface:#191b2b;--surface2:#22243a;--pink:#8dccff;--mint:#67f4d9;--muted:#bdc0d6;--line:#354965;--cyan:#68eafa;--sunset:#b7a4ff}
+body{background:radial-gradient(ellipse at 88% 0,#203c6688 0,transparent 530px),radial-gradient(ellipse at 0 32%,#12354b66,transparent 580px),#10101c;background-attachment:fixed}
+.brandline h1{color:#a5d8ff;text-shadow:0 0 18px #489eff5c;letter-spacing:-1.8px;font-weight:950}
 .brandtag{color:#86e5ef;letter-spacing:2px}
-.brandline button{background:#2e203a;border-color:#d066a8;color:#ffd8ee;box-shadow:0 0 14px #ff40951c}
-#lxpHeader{position:relative}#lxpHeader:after{content:"";display:block;height:2px;border-radius:2px;margin-top:15px;background:linear-gradient(90deg,#ff70b9,#ffb487 35%,#6ef0fa 90%);box-shadow:0 0 12px #ff71b555}
-#stats>div{background:linear-gradient(145deg,#222039,#171d2c);border-color:#554463}
+.brandline button{background:#20344a;border-color:#659fda;color:#d9eeff;box-shadow:0 0 14px #409cff1c}
+#lxpHeader{position:relative}#lxpHeader:after{content:"";display:block;height:2px;border-radius:2px;margin-top:15px;background:linear-gradient(90deg,#8dccff,#b7a4ff 35%,#6ef0fa 90%);box-shadow:0 0 12px #71baff55}
+#stats>div{background:linear-gradient(145deg,#1d3049,#171d2c);border-color:#405675}
 #stats strong{color:var(--cyan);text-shadow:0 0 12px #50f0ff33}
-#stats>div:nth-child(2) strong{color:#ffa2d3}#stats>div:nth-child(3) strong{color:#ffc28f}
-#currentTab{color:#f7e9fb}.pagekicker{color:#86d6e7}
-.dash-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#261e3e 0,#2e203d 55%,#193444 100%);border-color:#a35b96;box-shadow:0 0 22px #ec5ca318,inset 0 1px 0 #ff91cc25}
-.dash-hero:before{content:"";position:absolute;z-index:-1;right:-28px;top:-52px;width:230px;height:230px;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 9px,#291e3700 9px 12px),linear-gradient(180deg,#f99b8b44,#f15fac33 52%,#b664d015);mask-image:linear-gradient(#000,transparent);pointer-events:none}
-.dash-eyebrow{color:#ffb0d8}.dash-hero h2{color:#fff0fa;text-shadow:0 0 17px #ff6fc22a}
+#stats>div:nth-child(2) strong{color:#a5d8ff}#stats>div:nth-child(3) strong{color:#c9baff}
+#currentTab{color:#e9f5ff}.pagekicker{color:#86d6e7}
+.dash-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#192c48 0,#242344 55%,#193444 100%);border-color:#598aca;box-shadow:0 0 22px #5ca8ec18,inset 0 1px 0 #91caff25}
+.dash-hero:before{content:"";position:absolute;z-index:-1;right:-28px;top:-52px;width:230px;height:230px;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 9px,#291e3700 9px 12px),linear-gradient(180deg,#8bbdf944,#5faaf133 52%,#646ed015);mask-image:linear-gradient(#000,transparent);pointer-events:none}
+.dash-eyebrow{color:#b0dcff}.dash-hero h2{color:#f0f8ff;text-shadow:0 0 17px #6fbaff2a}
 #dashClock{color:#87f3ff!important;text-shadow:0 0 14px #55e7ff44}
-.dash-metric{background:#151a2ce8;border-color:#4c4a69}.dash-metric strong{color:#77f2e2}.dash-metric:nth-child(2) strong{color:#ff9dcc}.dash-metric:nth-child(3) strong{color:#ffbd8d}
-.panel{background:linear-gradient(150deg,#201e32,#181c2b);border-color:#49405d;box-shadow:0 5px 18px #07071466}
-.panel h2{color:#f9ecfa}.dash-tile{background:linear-gradient(145deg,#2a233e,#1c2638);border-color:#5d4169;position:relative;overflow:hidden}
-.dash-tile:before{content:"";height:2px;position:absolute;left:0;right:0;top:0;background:linear-gradient(90deg,#ff70b9,transparent 80%);opacity:.8}
+.dash-metric{background:#151a2ce8;border-color:#4c4a69}.dash-metric strong{color:#77f2e2}.dash-metric:nth-child(2) strong{color:#9dcfff}.dash-metric:nth-child(3) strong{color:#c8b9ff}
+.panel{background:linear-gradient(150deg,#1c293e,#181c2b);border-color:#3a4b67;box-shadow:0 5px 18px #07071466}
+.panel h2{color:#ecf5fa}.dash-tile{background:linear-gradient(145deg,#22344e,#1c2638);border-color:#405c80;position:relative;overflow:hidden}
+.dash-tile:before{content:"";height:2px;position:absolute;left:0;right:0;top:0;background:linear-gradient(90deg,#8dccff,transparent 80%);opacity:.8}
 .dash-tile:nth-child(even){border-color:#34596b}.dash-tile:nth-child(even):before{background:linear-gradient(90deg,#6cecf4,transparent 80%)}
-.dash-tile .tile-icon{filter:drop-shadow(0 0 6px #ff83c048)}
-button.primary,#missions button:not(:disabled),.relationship-mission button:not(:disabled),#hcRefresh:not(:disabled),#hcGoals button:not(:disabled){background:linear-gradient(135deg,#a82c79,#713a9c);border-color:#ff88cd;color:#fff;box-shadow:0 0 12px #fa47ab20}
-button:not(.primary){border-color:#56506d}
+.dash-tile .tile-icon{filter:drop-shadow(0 0 6px #83c0ff48)}
+button.primary,#missions button:not(:disabled),.relationship-mission button:not(:disabled),#hcRefresh:not(:disabled),#hcGoals button:not(:disabled){background:linear-gradient(135deg,#1c5792,#5147a2);border-color:#91c9ff;color:#fff;box-shadow:0 0 12px #479ffa20}
+button:not(.primary){border-color:#435a76}
 button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline-color:#6aeefa}
-#lxpSidebar{background:linear-gradient(150deg,#30203b,#171a2d 48%,#142c3b);border-right-color:#a25f9a}
-#worldtabs button.active{background:linear-gradient(125deg,#a82c79,#4c407f);border-color:#f98ec8;box-shadow:0 0 18px #ff60b72e}
+#lxpSidebar{background:linear-gradient(150deg,#1e3450,#171a2d 48%,#142c3b);border-right-color:#5f85be}
+#worldtabs button.active{background:linear-gradient(125deg,#1c5792,#4c407f);border-color:#8ec8f9;box-shadow:0 0 18px #60b7ff2e}
 #worldtabs button.active svg{color:#9af2ff}
-.event-card{background:linear-gradient(145deg,#252339,#1c2434);border-color:#59466d}
-.event-card:not(.seasonal-card){border-left:3px solid #e875b9}
+.event-card{background:linear-gradient(145deg,#202c42,#1c2434);border-color:#405a7b}
+.event-card:not(.seasonal-card){border-left:3px solid #75b9e8}
 .event-card progress,progress{accent-color:#60e6d8}
 .event-step{border-color:#443e55}.event-step .reward,.reward,#feedback,.dash-feed span{color:#83f3d0}
-.event-bonus{color:#ffb5d9!important}
-.mission,.fold{background:#24263a;border-color:#49415e}
-.fold>summary,summary{color:#f6b3df}
-input,select{background:#171a2b;border-color:#574968;color:#f8f4fc}
+.event-bonus{color:#b5dcff!important}
+.mission,.fold{background:#24263a;border-color:#3d506b}
+.fold>summary,summary{color:#b3dfff}
+input,select{background:#171a2b;border-color:#405773;color:#f8f4fc}
 .gift-subset{border-color:#547b76;background:#1d302f}
 .gift-subset summary{color:#9cf6de}
-.portrait-choice[aria-pressed=true]{border-color:#ff8bcf!important;box-shadow:0 0 0 2px #ff8bcf,0 0 14px #ff56ab66!important}
-@media(hover:hover){.dash-tile:hover{border-color:#ff88cd;box-shadow:0 0 15px #ff65b51f}.dash-tile:nth-child(even):hover{border-color:#79eafa;box-shadow:0 0 15px #6cecf41f}}
+.portrait-choice[aria-pressed=true]{border-color:#8bcfff!important;box-shadow:0 0 0 2px #8bcfff,0 0 14px #56abff66!important}
+@media(hover:hover){.dash-tile:hover{border-color:#91c9ff;box-shadow:0 0 15px #65b5ff1f}.dash-tile:nth-child(even):hover{border-color:#79eafa;box-shadow:0 0 15px #6cecf41f}}
 @media(max-width:520px){.dash-hero:before{width:175px;height:175px}.dash-hero{padding:15px}.dash-tile{min-height:104px}.event-step{gap:8px}.event-step button{min-width:72px;min-height:44px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* Club lighting accents, without changing seasonal illustrations. */
+:root{--pink:#9dd4ff;--cyan:#70efff;--sunset:#b7a4ff}
+#lxpHeader:after{background:linear-gradient(90deg,#a7d8ff,#a994ff 47%,#70efff);box-shadow:0 0 14px #75bcff66}
+.brandline h1{color:#a8d8ff;text-shadow:0 0 8px #85c9ff66,0 0 24px #368aff55}
+.dash-hero{background:linear-gradient(115deg,#152b48,#252345 62%,#153d4c)}
+.dash-hero:before{background:repeating-linear-gradient(0deg,transparent 0 9px,#111b2d55 9px 12px),linear-gradient(180deg,#a0d9ff55,#8a70ee33 65%,transparent)}
+button.primary,#missions button:not(:disabled),.relationship-mission button:not(:disabled),#hcRefresh:not(:disabled),#hcGoals button:not(:disabled){background:linear-gradient(125deg,#a9dcff,#79b9f5);color:#10253e;border-color:#c4e7ff;box-shadow:0 0 12px #75bfff38}
+#worldtabs button.active,#worldtabs button[data-tab].active{background:linear-gradient(125deg,#235a8d,#393a7a);border-color:#a2d4ff;color:#f1faff}
+.portrait-trigger{border-color:#5c91bc!important;background:#20334c!important}.portrait-thumb{border-color:#a5d8ff!important}.portrait-sheet h2{color:#a5d8ff!important}.portrait-grid h3{color:#a5d8ff!important}.portrait-choice[aria-pressed=true]:after{background:#337eb6!important}
+#worldmap .lxp-pin,.lxp-pin{background:#236caa}#dashClock{color:#a5e4ff!important}.relationship-mission{border-left-color:#9dd4ff}.heartplus,#feedback.heart-feedback{color:#9dd4ff}input[type=range],input[type=checkbox]{accent-color:#92caff}
