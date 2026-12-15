@@ -1,0 +1,41 @@
+/* LIFE XP: Vice 2026 | neon accents, readable surfaces */
+:root{--bg:#10101c;--surface:#191b2b;--surface2:#22243a;--pink:#ff75bf;--mint:#67f4d9;--muted:#bdc0d6;--line:#453955;--cyan:#68eafa;--sunset:#ffb487}
+body{background:radial-gradient(ellipse at 88% 0,#46203f88 0,transparent 530px),radial-gradient(ellipse at 0 32%,#12354b66,transparent 580px),#10101c;background-attachment:fixed}
+.brandline h1{color:#ff8dc9;text-shadow:0 0 18px #ff45975c;letter-spacing:-1.8px;font-weight:950}
+.brandtag{color:#86e5ef;letter-spacing:2px}
+.brandline button{background:#2e203a;border-color:#d066a8;color:#ffd8ee;box-shadow:0 0 14px #ff40951c}
+#lxpHeader{position:relative}#lxpHeader:after{content:"";display:block;height:2px;border-radius:2px;margin-top:15px;background:linear-gradient(90deg,#ff70b9,#ffb487 35%,#6ef0fa 90%);box-shadow:0 0 12px #ff71b555}
+#stats>div{background:linear-gradient(145deg,#222039,#171d2c);border-color:#554463}
+#stats strong{color:var(--cyan);text-shadow:0 0 12px #50f0ff33}
+#stats>div:nth-child(2) strong{color:#ffa2d3}#stats>div:nth-child(3) strong{color:#ffc28f}
+#currentTab{color:#f7e9fb}.pagekicker{color:#86d6e7}
+.dash-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#261e3e 0,#2e203d 55%,#193444 100%);border-color:#a35b96;box-shadow:0 0 22px #ec5ca318,inset 0 1px 0 #ff91cc25}
+.dash-hero:before{content:"";position:absolute;z-index:-1;right:-28px;top:-52px;width:230px;height:230px;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 9px,#291e3700 9px 12px),linear-gradient(180deg,#f99b8b44,#f15fac33 52%,#b664d015);mask-image:linear-gradient(#000,transparent);pointer-events:none}
+.dash-eyebrow{color:#ffb0d8}.dash-hero h2{color:#fff0fa;text-shadow:0 0 17px #ff6fc22a}
+#dashClock{color:#87f3ff!important;text-shadow:0 0 14px #55e7ff44}
+.dash-metric{background:#151a2ce8;border-color:#4c4a69}.dash-metric strong{color:#77f2e2}.dash-metric:nth-child(2) strong{color:#ff9dcc}.dash-metric:nth-child(3) strong{color:#ffbd8d}
+.panel{background:linear-gradient(150deg,#201e32,#181c2b);border-color:#49405d;box-shadow:0 5px 18px #07071466}
+.panel h2{color:#f9ecfa}.dash-tile{background:linear-gradient(145deg,#2a233e,#1c2638);border-color:#5d4169;position:relative;overflow:hidden}
+.dash-tile:before{content:"";height:2px;position:absolute;left:0;right:0;top:0;background:linear-gradient(90deg,#ff70b9,transparent 80%);opacity:.8}
+.dash-tile:nth-child(even){border-color:#34596b}.dash-tile:nth-child(even):before{background:linear-gradient(90deg,#6cecf4,transparent 80%)}
+.dash-tile .tile-icon{filter:drop-shadow(0 0 6px #ff83c048)}
+button.primary,#missions button:not(:disabled),.relationship-mission button:not(:disabled),#hcRefresh:not(:disabled),#hcGoals button:not(:disabled){background:linear-gradient(135deg,#a82c79,#713a9c);border-color:#ff88cd;color:#fff;box-shadow:0 0 12px #fa47ab20}
+button:not(.primary){border-color:#56506d}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline-color:#6aeefa}
+#lxpSidebar{background:linear-gradient(150deg,#30203b,#171a2d 48%,#142c3b);border-right-color:#a25f9a}
+#worldtabs button.active{background:linear-gradient(125deg,#a82c79,#4c407f);border-color:#f98ec8;box-shadow:0 0 18px #ff60b72e}
+#worldtabs button.active svg{color:#9af2ff}
+.event-card{background:linear-gradient(145deg,#252339,#1c2434);border-color:#59466d}
+.event-card:not(.seasonal-card){border-left:3px solid #e875b9}
+.event-card progress,progress{accent-color:#60e6d8}
+.event-step{border-color:#443e55}.event-step .reward,.reward,#feedback,.dash-feed span{color:#83f3d0}
+.event-bonus{color:#ffb5d9!important}
+.mission,.fold{background:#24263a;border-color:#49415e}
+.fold>summary,summary{color:#f6b3df}
+input,select{background:#171a2b;border-color:#574968;color:#f8f4fc}
+.gift-subset{border-color:#547b76;background:#1d302f}
+.gift-subset summary{color:#9cf6de}
+.portrait-choice[aria-pressed=true]{border-color:#ff8bcf!important;box-shadow:0 0 0 2px #ff8bcf,0 0 14px #ff56ab66!important}
+@media(hover:hover){.dash-tile:hover{border-color:#ff88cd;box-shadow:0 0 15px #ff65b51f}.dash-tile:nth-child(even):hover{border-color:#79eafa;box-shadow:0 0 15px #6cecf41f}}
+@media(max-width:520px){.dash-hero:before{width:175px;height:175px}.dash-hero{padding:15px}.dash-tile{min-height:104px}.event-step{gap:8px}.event-step button{min-width:72px;min-height:44px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
