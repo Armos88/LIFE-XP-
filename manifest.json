@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "count": 50,
+  "avatars": [
+    {
+      "id": "core-black-male-average",
+      "path": "assets/avatars/core-black-male-average.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "average",
+      "background": "black"
+    },
+    {
+      "id": "core-white-male-average",
+      "path": "assets/avatars/core-white-male-average.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "average",
+      "background": "white"
+    },
+    {
+      "id": "core-asian-male-average",
+      "path": "assets/avatars/core-asian-male-average.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "average",
+      "background": "asian"
+    },
+    {
+      "id": "core-latino-male-average",
+      "path": "assets/avatars/core-latino-male-average.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "average",
+      "background": "latino"
+    },
+    {
+      "id": "core-middle-eastern-male-average",
+      "path": "assets/avatars/core-middle-eastern-male-average.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "average",
+      "background": "middle-eastern"
+    },
+    {
+      "id": "core-black-male-heavyset",
+      "path": "assets/avatars/core-black-male-heavyset.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "heavyset",
+      "background": "black"
+    },
+    {
+      "id": "core-white-male-heavyset",
+      "path": "assets/avatars/core-white-male-heavyset.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "heavyset",
+      "background": "white"
+    },
+    {
+      "id": "core-asian-male-heavyset",
+      "path": "assets/avatars/core-asian-male-heavyset.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "heavyset",
+      "background": "asian"
+    },
+    {
+      "id": "core-latino-male-heavyset",
+      "path": "assets/avatars/core-latino-male-heavyset.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "heavyset",
+      "background": "latino"
+    },
+    {
+      "id": "core-middle-eastern-male-heavyset",
+      "path": "assets/avatars/core-middle-eastern-male-heavyset.webp",
+      "collection": "core",
+      "gender": "male",
+      "body_type": "heavyset",
+      "background": "middle-eastern"
+    },
+    {
+      "id": "core-black-female-average",
+      "path": "assets/avatars/core-black-female-average.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "average",
+      "background": "black"
+    },
+    {
+      "id": "core-white-female-average",
+      "path": "assets/avatars/core-white-female-average.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "average",
+      "background": "white"
+    },
+    {
+      "id": "core-asian-female-average",
+      "path": "assets/avatars/core-asian-female-average.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "average",
+      "background": "asian"
+    },
+    {
+      "id": "core-latino-female-average",
+      "path": "assets/avatars/core-latino-female-average.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "average",
+      "background": "latino"
+    },
+    {
+      "id": "core-middle-eastern-female-average",
+      "path": "assets/avatars/core-middle-eastern-female-average.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "average",
+      "background": "middle-eastern"
+    },
+    {
+      "id": "core-black-female-heavyset",
+      "path": "assets/avatars/core-black-female-heavyset.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "heavyset",
+      "background": "black"
+    },
+    {
+      "id": "core-white-female-heavyset",
+      "path": "assets/avatars/core-white-female-heavyset.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "heavyset",
+      "background": "white"
+    },
+    {
+      "id": "core-asian-female-heavyset",
+      "path": "assets/avatars/core-asian-female-heavyset.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "heavyset",
+      "background": "asian"
+    },
+    {
+      "id": "core-latino-female-heavyset",
+      "path": "assets/avatars/core-latino-female-heavyset.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "heavyset",
+      "background": "latino"
+    },
+    {
+      "id": "core-middle-eastern-female-heavyset",
+      "path": "assets/avatars/core-middle-eastern-female-heavyset.webp",
+      "collection": "core",
+      "gender": "female",
+      "body_type": "heavyset",
+      "background": "middle-eastern"
+    },
+    {
+      "id": "variety-01",
+      "path": "assets/avatars/variety-01.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-02",
+      "path": "assets/avatars/variety-02.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-03",
+      "path": "assets/avatars/variety-03.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-04",
+      "path": "assets/avatars/variety-04.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-05",
+      "path": "assets/avatars/variety-05.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-06",
+      "path": "assets/avatars/variety-06.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-07",
+      "path": "assets/avatars/variety-07.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-08",
+      "path": "assets/avatars/variety-08.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-09",
+      "path": "assets/avatars/variety-09.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-10",
+      "path": "assets/avatars/variety-10.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-11",
+      "path": "assets/avatars/variety-11.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-12",
+      "path": "assets/avatars/variety-12.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-13",
+      "path": "assets/avatars/variety-13.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-14",
+      "path": "assets/avatars/variety-14.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-15",
+      "path": "assets/avatars/variety-15.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-16",
+      "path": "assets/avatars/variety-16.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-17",
+      "path": "assets/avatars/variety-17.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-18",
+      "path": "assets/avatars/variety-18.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-19",
+      "path": "assets/avatars/variety-19.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "variety-20",
+      "path": "assets/avatars/variety-20.webp",
+      "collection": "variety"
+    },
+    {
+      "id": "legacy-01",
+      "path": "assets/avatars/legacy-01.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-02",
+      "path": "assets/avatars/legacy-02.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-03",
+      "path": "assets/avatars/legacy-03.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-04",
+      "path": "assets/avatars/legacy-04.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-05",
+      "path": "assets/avatars/legacy-05.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-06",
+      "path": "assets/avatars/legacy-06.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-07",
+      "path": "assets/avatars/legacy-07.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-08",
+      "path": "assets/avatars/legacy-08.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-09",
+      "path": "assets/avatars/legacy-09.webp",
+      "collection": "legacy"
+    },
+    {
+      "id": "legacy-10",
+      "path": "assets/avatars/legacy-10.webp",
+      "collection": "legacy"
+    }
+  ]
+}
